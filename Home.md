@@ -6,6 +6,8 @@ However debugging the functionality now takes place during execution time when t
 
 The SPHINX infrastructure consists of a number of tools, which can be used by application developers to:
 1. define XML-messages
+
+1. define XML-messages
 2. MONITOR XML-messages
 3. STIMULATE XML-messages on event
 4. PERSIST XML-messages
