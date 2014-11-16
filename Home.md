@@ -5,8 +5,6 @@ An UDP broadcast network enables the developer to use multiple interacting progr
 However debugging the functionality now takes place during execution time when the smaller programs are integrated. To facilitate this, monitoring and stimulating data interactions are required. The data is defined by XML (ASCII) strings and is thereby (virtual) machine and language independent. 
 
 The SPHINX infrastructure consists of a number of tools, which can be used by application developers to:
-1. aap
-1. n
 
 1. define XML-messages
 2. MONITOR XML-messages
