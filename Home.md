@@ -5,11 +5,11 @@ An UDP broadcast network enables the developer to use multiple interacting progr
 However debugging the functionality now takes place during execution time when the smaller programs are integrated. To facilitate this, monitoring and stimulating data interactions are required. The data is defined by XML (ASCII) strings and is thereby (virtual) machine and language independent. 
 
 The SPHINX infrastructure consists of a number of tools, which can be used by application developers to:
-1) define XML-messages
-2) MONITOR XML-messages
-3) STIMULATE XML-messages on event
-4) PERSIST XML-messages
-5) store XML-messages as CONTEXT data
-6) RETRIEVE persisted XML-messages
-7) RETRIEVE contextual XML-messages
-8) MANAGE persisted and contextual messages
+1 define XML-messages
+2 MONITOR XML-messages
+3 STIMULATE XML-messages on event
+4 PERSIST XML-messages
+5 store XML-messages as CONTEXT data
+6 RETRIEVE persisted XML-messages
+7 RETRIEVE contextual XML-messages
+8 MANAGE persisted and contextual messages
