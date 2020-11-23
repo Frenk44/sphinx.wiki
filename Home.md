@@ -9,8 +9,4 @@ The SPHINX infrastructure consists of a number of tools, which can be used by ap
 1. define XML-messages
 2. MONITOR XML-messages
 3. STIMULATE XML-messages on event
-4. PERSIST XML-messages
-5. store XML-messages as CONTEXT data
-6. RETRIEVE persisted XML-messages
-7. RETRIEVE contextual XML-messages
-8. MANAGE persisted and contextual messages
+
