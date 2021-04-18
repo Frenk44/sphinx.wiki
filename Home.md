@@ -9,4 +9,5 @@ The SPHINX infrastructure consists of a number of tools, which can be used by ap
 1. define XML-messages
 2. MONITOR XML-messages
 3. STIMULATE XML-messages on event
+4. Load PCAP file for offline analysis
 
