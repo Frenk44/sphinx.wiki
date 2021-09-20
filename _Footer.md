@@ -1,1 +1,1 @@
-![gezinsman logo](https://gezinsman.nl/portal/images/icons-384x384.png)
+![gezinsman logo](https://gezinsman.nl/portal/images/icons/icon-384x384.png)
